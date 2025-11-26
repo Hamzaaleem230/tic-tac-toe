@@ -114,22 +114,23 @@ h1 {
         /* vertical lines */ linear-gradient(
       90deg,
       transparent 0 33%,
-      rgba(0, 255, 255, 0.25) 33% 35%,
+      rgba(0, 255, 255, 1) 33% 35%,
       transparent 35% 66%,
-      rgba(0, 255, 255, 0.25) 66% 68%,
+      rgba(0, 255, 255, 1) 66% 68%,
       transparent 68% 100%
     ),
     /* horizontal lines */
       linear-gradient(
         180deg,
         transparent 0 33%,
-        rgba(0, 255, 255, 0.25) 33% 35%,
+       rgba(0, 255, 255, 1) 33% 35%,
         transparent 35% 66%,
-        rgba(0, 255, 255, 0.25) 66% 68%,
+        rgba(0, 255, 255, 1) 66% 68%,
         transparent 68% 100%
       );
   background-size: 100% 100%;
   opacity: 1;
+  filter: brightness(1.03);
 }
 
 /* glowing highlights */
